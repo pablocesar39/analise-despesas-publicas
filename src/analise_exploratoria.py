@@ -14,7 +14,7 @@ def limpar_moeda(serie):
         errors="coerce"
     )
 
-df_emp = pd.read_csv("projeto_final/tratados/Empenhos_Tratado.csv", low_memory=False)
+df_emp = pd.read_csv("C:/Users/pablo/Documents/vs code projetos/projeto_final/tratados/Empenhos_Tratado.csv", low_memory=False)
 df_pag = pd.read_csv("projeto_final/tratados/Pagamentos_Tratado.csv", low_memory=False)
 df_fav = pd.read_csv("projeto_final/tratados/Favorecidos_Tratado.csv", low_memory=False)
 
@@ -107,5 +107,5 @@ plt.ylabel("Valor (R$ Milhoes)")
 plt.tight_layout()
 plt.savefig(SAIDA_DIR / "grafico_top5_outliers.png", dpi=150)
 plt.close()
-
+    
 print("Graficos e tabela resumo salvos na pasta do script.")
